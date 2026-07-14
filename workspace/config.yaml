@@ -1,0 +1,9 @@
+model:
+  provider: anthropic
+  default: claude-haiku-4-5
+
+platforms:
+  api_server:
+    port: 8642
+    enabled: true
+mcp_servers: {}
